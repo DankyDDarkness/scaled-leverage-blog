@@ -97,6 +97,77 @@ POSTS = {
      lines=[('big', 'INTRODUCE', 84), ('big', 'A SPEAKER', 84), ('paint', 'COPY THIS', 104), ('sub', 'Word for word templates', 28)]),
 }
 
+
+# ---------- Batch 2 (January to March 2027) ----------
+PROGRAM = f'''<div class="prog" style="left:528px;top:118px"><div class="prog__head">TODAY&rsquo;S SPEAKERS</div>
+<div class="prog__row"><img src="{HEADSHOT}" alt=""><div><b>YOUR NAME</b><i>Closing keynote, 9:00</i></div></div>
+<s></s><s></s><s style="width:86%"></s><s style="width:92%"></s><s style="width:58%"></s>
+<div class="prog__row prog__row--dim"><span></span><div><b>&nbsp;</b><i>&nbsp;</i></div></div></div>'''
+
+CONTRACT = '''<div class="deal" style="left:548px;top:96px"><b>SPEAKING AGREEMENT</b>
+<p>1. Fee and deposit</p><s></s><s style="width:80%"></s><p>2. Travel</p><s style="width:90%"></s>
+<p>3. Cancellation</p><s></s><s style="width:70%"></s><p>4. Recording</p><s style="width:84%"></s>
+<svg viewBox="0 0 240 60" aria-hidden="true"><path d="M6 44 C 30 4, 44 58, 64 30 S 96 8, 104 40 S 140 52, 150 22 S 190 40, 232 18" fill="none" stroke="#0a2240" stroke-width="4" stroke-linecap="round"/></svg>
+<u></u><em>Signed</em></div>'''
+
+BADGE = '''<div class="strap" style="left:690px;top:-20px"></div><div class="badge" style="left:570px;top:150px">
+<div class="badge__top">SALES KICKOFF</div><div class="badge__hole"></div><b>SPEAKER</b><i>YOUR NAME</i><s></s><s style="width:60%"></s></div>'''
+
+QCARDS = '''<div class="qc" style="left:560px;top:108px;transform:rotate(9deg)"><span>?</span></div>
+<div class="qc" style="left:530px;top:128px;transform:rotate(2deg)"><span>?</span></div>
+<div class="qc qc--front" style="left:500px;top:150px"><p>&ldquo;What should people do differently on Monday?&rdquo;</p><u></u><u style="width:55%"></u></div>'''
+
+EMAIL = '''<div class="mail" style="left:528px;top:120px"><div class="mail__bar"><i></i><i></i><i></i></div>
+<p><b>To:</b> [Planner name]</p><p><b>Subject:</b> A keynote for [Event]</p><hr>
+<s></s><s style="width:92%"></s><s style="width:78%"></s><s style="width:88%"></s><s style="width:50%"></s>
+<div class="mail__send">Send</div></div>'''
+
+POSTS.update({
+ 'how-to-become-a-conference-speaker': dict(
+     bg='#0a1a33', ryan='right-mid', brush=YELLOW,
+     prop=prop_photo('where-to-find-speaking-opportunities', .72, .55, 560, 470, w=1500, mask='55% 60%'),
+     lines=[('big', 'GET ON THE', 86), ('paint', 'CONFERENCE', 112), ('big', 'STAGE', 86)]),
+ 'speaker-bio-examples': dict(
+     bg='#f3f5f8', ink=INK, ryan='right-mid', brush=FLAME, grid='rgba(7,24,46,.07)', copyw=430, prop=PROGRAM,
+     lines=[('big', 'SPEAKER BIO:', 80), ('paint', 'COPY THIS', 104), ('sub', 'Three examples to adapt', 30)]),
+ 'speaking-engagement-contract': dict(
+     bg='#05070c', ryan='right-mid', brush=WHITE, copyw=430, prop=CONTRACT,
+     lines=[('big', 'SPEAKER', 100), ('paint', 'CONTRACT', 104), ('sub', 'What to put in it', 32)]),
+ 'how-to-set-your-speaking-fee': dict(
+     bg='radial-gradient(ellipse 60% 80% at 72% 40%,#ff9a4d 0%,#f5793b 45%,#c4481a 100%)', ryan='right-big', brush=INK, brushtext=WHITE,
+     lines=[('big', 'SET YOUR', 96), ('paint', 'SPEAKING FEE', 104), ('sub', 'And how to quote it', 32)]),
+ 'public-speaking-career': dict(
+     bg='#07182e', ryan='left-mid', brush=FLAME,
+     prop=prop_photo('how-to-get-speaking-engagements', .38, .72, 610, 520, w=1300, mask='50% 60%'),
+     lines=[('big', 'SPEAKING', 100), ('paint', 'AS A CAREER', 96), ('sub', 'What the work really looks like', 28)]),
+ 'how-to-become-a-corporate-speaker': dict(
+     bg='#05070c', ryan='right-mid', brush=YELLOW, copyw=430, prop=BADGE,
+     lines=[('big', 'GET BOOKED', 84), ('paint', 'BY COMPANIES', 92), ('sub', 'Kickoffs, offsites, internal events', 26)]),
+ 'speaker-proposal-template': dict(
+     bg='#ffc83d', ink=INK, ryan='left-big', brush=INK, brushtext=YELLOW, grid='rgba(7,24,46,.08)',
+     lines=[('big', 'SEND THIS', 104), ('paint', 'PROPOSAL', 124), ('sub', 'A one-page template', 34)]),
+ 'questions-to-ask-a-guest-speaker': dict(
+     bg='#0a1a33', ryan='right-mid', brush=YELLOW, copyw=430, prop=QCARDS,
+     lines=[('sticker', 'FOR ORGANIZERS', 32), ('big', 'ASK YOUR', 88), ('paint', 'SPEAKER THIS', 84)]),
+ 'how-to-pitch-event-organizers': dict(
+     bg='#f3f5f8', ink=INK, ryan='right-mid', brush=FLAME, grid='rgba(7,24,46,.07)', copyw=410, prop=EMAIL,
+     lines=[('big', 'PITCH EMAILS:', 72), ('paint', 'COPY THESE', 92), ('sub', 'Seven templates', 30)]),
+ 'keynote-vs-breakout-session': dict(
+     bg='#07182e', ryan='left-big', brush=YELLOW,
+     lines=[('big', 'KEYNOTE', 120), ('sticker', 'OR', 48), ('paint', 'BREAKOUT?', 112), ('sub', 'And where workshops fit', 30)]),
+ 'how-to-choose-a-leadership-keynote-speaker': dict(
+     bg='#05070c', ryan='right-mid', brush=FLAME,
+     prop=prop_photo('speaker-demo-reel', .82, .55, 600, 380, w=1400, mask='55% 70%'),
+     lines=[('sticker', 'FOR ORGANIZERS', 32), ('big', 'PICK THE RIGHT', 70), ('paint', 'LEADERSHIP', 100), ('big', 'KEYNOTE', 70)]),
+ 'motivational-speaker-for-sales-team': dict(
+     bg='radial-gradient(ellipse 55% 75% at 30% 40%,#ff6a3d 0%,#ef4136 45%,#b81f16 100%)', ryan='left-big', brush=YELLOW,
+     lines=[('sticker', 'FOR ORGANIZERS', 32), ('big', 'FIRE UP YOUR', 82), ('paint', 'SALES TEAM', 110)]),
+ 'speaker-media-kit': dict(
+     bg='#0a1a33', ryan='right-mid', brush=FLAME,
+     prop=prop_photo('speaker-one-sheet', .62, .5, 700, 400, w=1150, mask='42% 50%'),
+     lines=[('big', 'YOUR SPEAKER', 80), ('paint', 'MEDIA KIT', 118), ('sub', 'What planners download', 30)]),
+})
+
 CSS = '''
 *{margin:0;box-sizing:border-box}
 html,body{width:1280px;height:720px;overflow:hidden}
@@ -136,6 +207,44 @@ html,body{width:1280px;height:720px;overflow:hidden}
 .player__knob{position:absolute;left:25%;top:50%;width:20px;height:20px;margin:-10px 0 0 -10px;background:#fff;border-radius:50%}
 .bigplay{position:absolute;left:575px;top:240px;width:110px;height:110px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;box-shadow:0 12px 30px rgba(0,0,0,.45)}
 .bigplay svg{width:54px;height:54px;margin-left:8px}
+'''
+
+CSS += '''
+.prog{position:absolute;width:330px;padding:0 26px 26px;background:#fff;transform:rotate(-5deg);box-shadow:0 30px 60px -20px rgba(7,24,46,.55),0 4px 12px rgba(7,24,46,.15);display:flex;flex-direction:column;gap:10px}
+.prog__head{margin:0 -26px 8px;padding:12px 26px;background:#07182e;color:#fff;font-weight:900;font-size:17px;letter-spacing:.08em}
+.prog__row{display:flex;gap:14px;align-items:center}
+.prog__row img,.prog__row span{width:72px;height:72px;border-radius:50%;object-fit:cover;flex:none}
+.prog__row span{background:#d3d9e2}
+.prog__row b{display:block;font-weight:900;font-size:24px;color:#07182e;letter-spacing:-.02em}
+.prog__row i{display:block;font-style:normal;font-weight:700;font-size:15px;color:#b5410f;margin-top:4px}
+.prog__row--dim{opacity:.45;margin-top:6px}.prog__row--dim b,.prog__row--dim i{background:#d3d9e2;border-radius:4px;width:150px}
+.prog s{display:block;height:9px;border-radius:5px;background:#d3d9e2}
+.deal{position:absolute;width:320px;padding:28px 28px 24px;background:#fbf6ea;transform:rotate(-4deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.85);display:flex;flex-direction:column;gap:9px;color:#0a2240}
+.deal b{font-weight:900;font-size:19px;letter-spacing:.06em;margin-bottom:6px}
+.deal p{font-weight:700;font-size:15px;margin-top:4px}
+.deal s{display:block;height:8px;border-radius:4px;background:rgba(10,34,64,.18)}
+.deal svg{width:200px;margin:14px 0 -10px}
+.deal u{display:block;height:2px;background:rgba(10,34,64,.5);text-decoration:none}
+.deal em{font-style:normal;font-weight:700;font-size:12px;letter-spacing:.08em;color:#b5410f}
+.strap{position:absolute;width:44px;height:200px;background:linear-gradient(90deg,#c4481a,#f5793b,#c4481a);transform:rotate(5deg)}
+.badge{position:absolute;width:300px;padding:0 26px 28px;background:#fff;border-radius:14px;transform:rotate(5deg);box-shadow:0 30px 60px -20px rgba(0,0,0,.85);display:flex;flex-direction:column;gap:10px;overflow:hidden}
+.badge__top{margin:0 -26px 6px;padding:22px 26px 16px;background:#07182e;color:#ffc83d;font-weight:900;font-size:22px;letter-spacing:.08em;text-align:center}
+.badge__hole{position:absolute;left:50%;top:8px;width:56px;height:9px;margin-left:-28px;border-radius:5px;background:#05070c}
+.badge b{font-weight:900;font-size:56px;color:#f5793b;letter-spacing:-.02em;line-height:1;text-align:center}
+.badge i{font-style:normal;font-weight:900;font-size:22px;color:#07182e;text-align:center;letter-spacing:.04em}
+.badge s{display:block;height:9px;border-radius:5px;background:#d3d9e2;align-self:center;width:80%}
+.qc{position:absolute;width:300px;height:210px;background:#fbf6ea;border-radius:6px;box-shadow:0 24px 50px -18px rgba(0,0,0,.8);display:grid;place-items:center}
+.qc span{font-family:'Besley',serif;font-style:italic;font-size:120px;color:rgba(10,34,64,.18)}
+.qc--front{display:block;padding:26px 28px;transform:rotate(-5deg)}
+.qc--front p{font-family:'Besley',serif;font-style:italic;font-size:27px;line-height:1.22;color:#0a2240}
+.qc--front u{display:block;height:2px;margin-top:16px;background:rgba(10,34,64,.25);text-decoration:none}
+.mail{position:absolute;width:340px;padding:0 24px 24px;background:#fff;border-radius:10px;transform:rotate(-4deg);box-shadow:0 30px 60px -20px rgba(7,24,46,.55),0 4px 12px rgba(7,24,46,.15);display:flex;flex-direction:column;gap:9px;color:#07182e;overflow:hidden}
+.mail__bar{display:flex;gap:7px;margin:0 -24px 8px;padding:13px 18px;background:#e7ebf1}
+.mail__bar i{width:12px;height:12px;border-radius:50%;background:#b9c3d1}
+.mail p{font-size:16px;font-weight:700}.mail p b{font-weight:900;color:#4a5f7a}
+.mail hr{border:0;height:1px;background:#d3d9e2;margin:4px 0}
+.mail s{display:block;height:8px;border-radius:4px;background:#d3d9e2}
+.mail__send{align-self:flex-start;margin-top:8px;padding:9px 22px;background:#f5793b;color:#fff;font-weight:900;font-size:16px;border-radius:6px}
 '''
 
 def page(slug, d):
