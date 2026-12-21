@@ -1,0 +1,7 @@
+dist/
+preview/
+site-code/
+BATCH_REVIEW.md
+WRITING_BRIEF.md
+__pycache__/
+*.pyc
