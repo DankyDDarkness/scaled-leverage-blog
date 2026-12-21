@@ -6,8 +6,8 @@ meta_description: How to become a motivational speaker: pick one audience and on
 primary_keyword: how to become a motivational speaker
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 8
 hero_image: /blog-assets/how-to-become-a-motivational-speaker/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "Become a motivational speaker"

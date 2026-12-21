@@ -6,8 +6,8 @@ meta_description: A speaking agent, a speakers bureau and a speaker circuit firm
 primary_keyword: speaking agent
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 9
 hero_image: /blog-assets/speakers-bureau-vs-speaking-agent/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "Bureau vs agent?"

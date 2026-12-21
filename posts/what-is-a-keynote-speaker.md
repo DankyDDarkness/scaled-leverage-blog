@@ -6,8 +6,8 @@ meta_description: What is a keynote speaker? The person whose talk opens or clos
 primary_keyword: what is a keynote speaker
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 8
 hero_image: /blog-assets/what-is-a-keynote-speaker/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "What is a keynote speaker?"

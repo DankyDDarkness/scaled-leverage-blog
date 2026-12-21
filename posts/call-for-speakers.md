@@ -6,8 +6,8 @@ meta_description: A call for speakers is how conferences fill breakout sessions.
 primary_keyword: call for speakers
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 8
 hero_image: /blog-assets/call-for-speakers/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "Call for speakers: get picked"

@@ -6,8 +6,8 @@ meta_description: How to get speaking engagements: find events whose audience ha
 primary_keyword: how to get speaking engagements
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 9
 hero_image: /blog-assets/how-to-get-speaking-engagements/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "No name yet? Get booked"

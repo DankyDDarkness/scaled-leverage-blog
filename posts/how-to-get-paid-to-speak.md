@@ -6,8 +6,8 @@ meta_description: How to get paid to speak: move from unpaid talks to paid keyno
 primary_keyword: get paid to speak
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 8
 hero_image: /blog-assets/how-to-get-paid-to-speak/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "Unpaid talks crossed out, paid talks"

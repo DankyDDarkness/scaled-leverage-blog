@@ -6,8 +6,8 @@ meta_description: How to hire a keynote speaker: define the outcome, set a budge
 primary_keyword: hire a keynote speaker
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 10
 hero_image: /blog-assets/how-to-hire-a-keynote-speaker/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "For organizers: hiring a keynote?"

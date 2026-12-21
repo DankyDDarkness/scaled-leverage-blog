@@ -6,8 +6,8 @@ meta_description: Introducing a guest speaker template for keynotes, panels and 
 primary_keyword: introducing a guest speaker template
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 9
 hero_image: /blog-assets/how-to-introduce-a-guest-speaker/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "Introduce a speaker: copy this"

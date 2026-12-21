@@ -6,8 +6,8 @@ meta_description: A speaker one sheet is one page an organizer can judge you by.
 primary_keyword: speaker one sheet
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 9
 hero_image: /blog-assets/speaker-one-sheet/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "The one sheet"

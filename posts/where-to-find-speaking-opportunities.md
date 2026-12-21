@@ -6,8 +6,8 @@ meta_description: Public speaking opportunities are in associations, state chapt
 primary_keyword: public speaking opportunities
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 8
 hero_image: /blog-assets/where-to-find-speaking-opportunities/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "Where the paid stages are hiding"

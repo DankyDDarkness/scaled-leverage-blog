@@ -6,8 +6,8 @@ meta_description: A speaker reel is a two to three minute edit of you on live st
 primary_keyword: speaker reel
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 8
 hero_image: /blog-assets/speaker-demo-reel/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "Your reel: first 30s"

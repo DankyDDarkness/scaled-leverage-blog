@@ -6,8 +6,8 @@ meta_description: Speaker fees run from about $1,500 to over $100,000 per keynot
 primary_keyword: speaker fees
 author: Ryan Brady
 author_role: Founder and CEO, Scaled Leverage
-date_published: 2026-12-22
-date_updated: 2026-12-22
+date_published: 2026-12-21
+date_updated: 2026-12-21
 reading_minutes: 7
 hero_image: /blog-assets/how-much-do-speakers-get-paid/thumb.webp
 hero_alt: Ryan Brady of Scaled Leverage beside the words "What a keynote pays: $1,500 to $100K+"
